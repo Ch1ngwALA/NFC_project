@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/action_account" android:title="Cloud account"
+        android:icon="@drawable/ic_person" app:showAsAction="never" />
+    <item android:id="@+id/action_lock" android:title="Lock app now"
+        android:icon="@drawable/ic_lock" app:showAsAction="never" />
+</menu>

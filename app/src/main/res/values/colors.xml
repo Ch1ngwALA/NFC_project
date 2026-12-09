@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand -->
+    <color name="colorPrimary">#2E7D32</color>
+    <color name="colorPrimaryDark">#1B5E20</color>
+    <color name="colorPrimaryContainer">#D8F0DA</color>
+    <color name="colorOnPrimaryContainer">#0C3B10</color>
+    <color name="colorAccent">#E65100</color>
+    <color name="colorAccentContainer">#FFE6D5</color>
+
+    <!-- Status -->
+    <color name="colorSynced">#2E7D32</color>
+    <color name="colorUnsynced">#B26A00</color>
+    <color name="colorSyncedBg">#E3F4E4</color>
+    <color name="colorUnsyncedBg">#FFF1D6</color>
+    <color name="colorError">#C62828</color>
+
+    <!-- Surfaces -->
+    <color name="colorBackground">#F3F6F3</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorOutline">#DCE3DC</color>
+
+    <!-- Text -->
+    <color name="textPrimary">#1A1F1A</color>
+    <color name="textSecondary">#5F6B5F</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="onPrimarySoft">#CDE8CF</color>
+</resources>

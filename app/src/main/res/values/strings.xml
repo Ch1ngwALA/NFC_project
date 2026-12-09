@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Livestock Traceability</string>
+    <string name="lock_title">App locked</string>
+    <string name="lock_subtitle">Unlock with your fingerprint, face, or device PIN / pattern.</string>
+    <string name="unlock_prompt_title">Unlock Livestock Traceability</string>
+    <string name="unlock_prompt_subtitle">Confirm it\'s you to continue</string>
+</resources>

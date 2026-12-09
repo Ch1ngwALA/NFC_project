@@ -1,0 +1,15 @@
+# Build output
+build/
+/app/build/
+.gradle/
+*.apk
+*.aab
+
+# Machine-specific
+local.properties
+.idea/
+*.iml
+.DS_Store
+
+# Generated docs HTML (rebuild with docs/build/make.py)
+docs/build/guide.html
